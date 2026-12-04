@@ -36,7 +36,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Suspense fallback={null}>
           <Header />
         </Suspense>
-        <div className="flex-1">{children}</div>
+        {/* pb-20 no celular: espaço para a barra de abas que fica presa embaixo */}
+        <div className="flex-1 pb-20 md:pb-0">{children}</div>
 
         {/* Mostra as notificações (toast.success / toast.error) em qualquer tela */}
         <Toaster theme="dark" position="top-right" richColors />
